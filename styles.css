@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Onest:wght@100..900&display=swap');
+body{
+  background-color: black;
+  padding: 25px;
+  color : white;
+  font-family: "inter", sans-serif;
+}
+/* #title {
+	color: white;
+  font-family: "Figtree", sans-serif;
+  font-size: 50px;
+}
+*/
+#quote {
+  color: white;
+  font-family: "Onest", sans-serif;
+}
+
+.menu {
+  position: absolute;
+  top: 1px;
+  padding: 12px 12px;
+  font-family: "inter", sans-serif;
+  text-decoration: none;
+
+}
+
+
+h3 {
+  margin-top: 30px;
+}
+
+
+#demo {
+  padding: 12px 12px;
+  background-color: aliceblue;
+  color: black;
+  text-decoration: none;
+  border-radius: 12px 12px;
+  margin-right: 30px
+}
+a {
+  margin-right: 30px ;
+}
+a:link {
+  color: white;
+}
+a:visited {
+  color: white;
+}
+a:active {
+  color: grey;
+}
+a:hover {
+  color: lightgray;
+}
+footer {
+  margin-top: 75px;
+  font-size: small;
+}
+
+img {
+  padding: 30px 12px;
+  border-radius: 12px;
+}
+
+h6 {
+  font-weight: 400;
+}
+
+
+#title {
+  position: relative;
+  display: inline-block;
+  font-family: "Figtree", sans-serif;
+  font-size: 50px;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  white-space: pre;
+  color: transparent;
+  background:
+    radial-gradient(circle at 24% 80%, #ffd000 0 19%, transparent 22%),
+    radial-gradient(circle at 74% 26%, #ff7a00 0 21%, transparent 24%),
+    radial-gradient(circle at 50% 58%, #ff0066 0 23%, transparent 26%),
+    radial-gradient(circle at 12% 30%, #ff2d00 0 17%, transparent 20%),
+    linear-gradient(180deg, #b00028, #4d0016 96%);
+  background-size: 150% 190%;
+  background-position: 0% 0%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 0 18px #ff4d1a55) drop-shadow(0 0 6px #ffb70355);
+  animation: fx-lava-drift 9s ease-in-out infinite;
+}
+/* This Effect is from https://text-effects.colorion.co/effects/lava-lamp-text-effect/*/
+#title::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  pointer-events: none;
+  color: transparent;
+  background:
+    radial-gradient(circle at 32% 46%, #fff2a8 0 15%, transparent 18%),
+    radial-gradient(circle at 78% 72%, #ff7b00 0 22%, transparent 25%),
+    radial-gradient(circle at 60% 18%, #ff2d6f 0 18%, transparent 21%);
+  background-size: 200% 200%;
+  background-position: 100% 0%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  mix-blend-mode: screen;
+  animation: fx-lava-blobs 6.5s ease-in-out infinite;
+}
+
+@keyframes fx-lava-drift {
+  0%, 100% {
+    background-position: 0% 0%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+}
+
+@keyframes fx-lava-blobs {
+  0%, 100% {
+    background-position: 100% 0%;
+  }
+  50% {
+    background-position: 0% 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #title,
+  #title::after {
+    animation: none;
+  }
+}

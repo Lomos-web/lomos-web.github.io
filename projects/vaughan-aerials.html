@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-76G8J1PSCC');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaughan Historical Aerials Viewer - Documentation</title>
+  <style>
+    :root {
+      --bg-color: black;
+      --card-bg: #ffffff;
+      --primary: #1e3a8a;
+      --primary-light: #eff6ff;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --border-color: #e2e8f0;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --code-bg: #f1f5f9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: black;
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: black;
+      padding: 2.5rem 3rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border-color);
+    }
+
+    header {
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      color: white;
+      margin-bottom: 0.75rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+
+    .subtitle {
+      font-size: 1.125rem;
+      color: white;
+      margin-bottom: 1rem;
+    }
+
+    .badge-container {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+      
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--primary-light);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      border: 1px solid #bfdbfe;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      color: white;
+      margin-top: 2rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: white;
+    }
+
+    ul {
+      margin-bottom: 1.5rem;
+      padding-left: 1.5rem;
+      color: white;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    a {
+      color: white;
+      word-break: break-all;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      color: var(--accent-hover);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      background-color: black;
+      padding: 0.2rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.9em;
+      color: white;
+    }
+
+    .callout {
+      border-left: 4px solid #f59e0b;
+      padding: 1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1.5rem 0;
+      color: #92400e;
+    }
+
+    .callout-title {
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+      color: white;
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-color);
+      text-align: center;
+      font-size: 0.875rem;
+      color: white;
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding: 1rem 0.5rem;
+      }
+      .container {
+        padding: 1.5rem 1.25rem;
+      }
+      h1 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+        <div class="menu">
+        <a href="/index.html">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/projects.html">Projects</a>
+      </div>
+
+  <div class="container">
+    <header>
+      <h1>Vaughan Historical Aerials Viewer</h1>
+      <p class="subtitle">Interactive, Leaflet-based viewer for historical aerial imagery of the City of Vaughan, Ontario.</p>
+      <div class="badge-container">
+        <span class="badge">Leaflet.js</span>
+        <span class="badge">York Region AGS2 WMS</span>
+        <span class="badge">Open Source</span>
+        <span class="badge">Community Project</span>
+      </div>
+    </header>
+
+    <p>This site lets people explore historical imagery from 1860 and aerial photographs from 1954 onward using York Region map services. It provides a lightweight, easy-to-use alternative to the official York Region map viewer.</p>
+
+    <section>
+      <h2>Key Features</h2>
+      <ul>
+        <li><strong>Historical Coverage:</strong> View the 1860 county map and Vaughan aerial imagery from 1954, 1970, 1978, 1988, 1995, 1999, 2005, 2012, and 2025.</li>
+        <li><strong>Year Selection:</strong> Choose a year from the dropdown; 2025 is selected by default.</li>
+        <li><strong>AGS2 Imagery:</strong> Years 1970 through 2025 use the York Region AGS2 WMS service.</li>
+        <li><strong>Interactive Controls:</strong> Standard map navigation (pan, zoom) powered by Leaflet.</li>
+        <li><strong>Optimized Performance:</strong> Lightweight HTML, CSS, and JavaScript implementation for better mobile stability.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How It Works</h2>
+      <ul>
+        <li>The site uses <strong>Leaflet</strong> to display an OpenStreetMap base map and York Region imagery layers.</li>
+        <li>Years 1970 through 2025 use the York Region AGS2 WMS service at <code>ags2.yorkmaps.ca</code>.</li>
+        <li>The 1860 county map and 1954 aerial imagery use York Region ArcGIS REST map services.</li>
+        <li>The year dropdown is initialized to <code>2025</code>. Choose another year to replace the active imagery layer.</li>
+        <li>Navigation and controls behave like typical web mapping applications (drag to pan, scroll or buttons to zoom).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Usage</h2>
+      <ul>
+        <li>Go to <a href="https://vaughan-aerials.github.io" target="_blank" rel="noopener">vaughan-aerials.github.io</a> on any browser.</li>
+        <li>Open <code>index.html</code> in a browser or view the site via GitHub Pages (this repository is configured as a GitHub Pages site).</li>
+        <li>On mobile devices, the site aims to be more stable than the official York Region viewer, though performance depends on the device and network connection.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Data & Attribution</h2>
+      <p>The imagery is provided by York Region through <strong>AGS2 WMS and ArcGIS REST map services</strong>. This project uses those services but is not maintained or operated by York Region. The base map is provided by OpenStreetMap.</p>
+    </section>
+
+    <div class="callout">
+      <div class="callout-title">Not Affiliated</div>
+      <p>This project is <strong>NOT</strong> affiliated with York Region or any government organization. It is a community-focused viewer provided "as-is" to make Vaughan's historical imagery more accessible to the public.</p>
+    </div>
+
+    <section>
+      <h2>Tech Stack</h2>
+      <ul>
+        <li><strong>Frontend:</strong> HTML, CSS, JavaScript</li>
+        <li><strong>Mapping Engine:</strong> Leaflet.js</li>
+        <li><strong>Data Sources:</strong> York Region AGS2 WMS and ArcGIS REST map services</li>
+        <li><strong>Base Map:</strong> OpenStreetMap</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Troubleshooting & Notes</h2>
+      <ul>
+        <li><strong>Missing Imagery:</strong> If imagery does not load for a selected year, check your network connection — the site fetches data live from the York Region WMS servers.</li>
+        <li><strong>Mobile Performance:</strong> If a layer causes slowdowns or crashes on certain mobile devices, try a different browser or free up browser memory.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contributing</h2>
+      <p>This is a small community project. If you'd like to contribute (fixes, improvements, accessibility tweaks), feel free to open an issue or a pull request on GitHub.</p>
+    </section>
+
+    <section>
+      <h2>Credits</h2>
+      <p>Special thanks to <a href="https://github.com/bryan7ran" target="_blank" rel="noopener">bryan7ran</a> for <a href="https://github.com/Vaughan-aerials/vaughan-aerials.github.io/pull/1" target="_blank" rel="noopener">pull request #1</a>, which updated the York Region WMS endpoint from <code>ww3.yorkmaps.ca</code> to <code>ags2.yorkmaps.ca</code> and restored the aerial imagery layers.</p>
+    </section>
+
+    <section>
+      <h2>Contact & Repository</h2>
+      <p>Repository: <a href="https://github.com/Vaughan-aerials/vaughan-aerials.github.io" target="_blank" rel="noopener">https://github.com/Vaughan-aerials/vaughan-aerials.github.io</a></p>
+    </section>
+
+    <footer>
+      <p>&copy; Vaughan Historical Aerials Viewer. Community project.</p>
+    </footer>
+  </div>
+    <footer>
+    <a href="https://github.com/Lomos-web">Github</a>
+    <a href="https://lomos-web.itch.io/">Itch.io</a>
+    <a href="https://lomosc.wixsite.com/lomos">Old Website</a>
+    <p>© 2026 Lomos Technologies. All rights reserved.</p>
+  </footer>
+</body>
+</html>
